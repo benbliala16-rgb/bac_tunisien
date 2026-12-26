@@ -1,0 +1,9 @@
+My Daily Production:from Monday to Saturday:collecting datasets for bac_tunisien Library/improving logic and skills:
+***Thursday 23 December 2026***
+Php && mysql:sending and Receiving Data(add data,show data):45min
+***Wednesday 24 December 2026***
+Algorithms:Dealing with Text and Binary files(local hospital database):90min
+Pyqt5_user_interfaces with python(local hospital interface):35min
+***Friday 25 December 2026***
+Primitive functions:(3 exercices done):40min
+
